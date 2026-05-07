@@ -1,0 +1,4 @@
+*.html
+res/
+quiz-app/node_modules/
+quiz-app/dist/
