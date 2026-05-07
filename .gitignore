@@ -1,4 +1,7 @@
-*.html
+# Downloaded exam HTML files
+/*.html
 res/
+
+# Quiz app build artifacts
 quiz-app/node_modules/
 quiz-app/dist/
